@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T01:51:59.693277-06:00",
+  "generated_at": "2026-12-20T07:50:04.841592-06:00",
   "timezone": "America/Chicago",
   "channel": {
     "id": "TheMidWestPlainsman",
@@ -10,54 +10,6 @@
     "background": "https://mp3tourl.com/images/1790116455920-0030dd1a-85d7-401a-bb1b-8cdb4160da9a.png"
   },
   "programmes": [
-    {
-      "channel_id": "TheMidWestPlainsman",
-      "title": "The Mid West Plainsman",
-      "description": "The Mid West Plainsman Is A Media Broadcast Content Creator In Waterloo, Iowa Covering Everything In The Cedar Valley Corridor and Central Iowa",
-      "start": "2026-12-20T01:50:00-06:00",
-      "end": "2026-12-20T02:50:00-06:00",
-      "icon": "https://mp3tourl.com/images/1790116455920-0030dd1a-85d7-401a-bb1b-8cdb4160da9a.png"
-    },
-    {
-      "channel_id": "TheMidWestPlainsman",
-      "title": "The Mid West Plainsman",
-      "description": "The Mid West Plainsman Is A Media Broadcast Content Creator In Waterloo, Iowa Covering Everything In The Cedar Valley Corridor and Central Iowa",
-      "start": "2026-12-20T02:50:00-06:00",
-      "end": "2026-12-20T03:50:00-06:00",
-      "icon": "https://mp3tourl.com/images/1790116455920-0030dd1a-85d7-401a-bb1b-8cdb4160da9a.png"
-    },
-    {
-      "channel_id": "TheMidWestPlainsman",
-      "title": "The Mid West Plainsman",
-      "description": "The Mid West Plainsman Is A Media Broadcast Content Creator In Waterloo, Iowa Covering Everything In The Cedar Valley Corridor and Central Iowa",
-      "start": "2026-12-20T03:50:00-06:00",
-      "end": "2026-12-20T04:50:00-06:00",
-      "icon": "https://mp3tourl.com/images/1790116455920-0030dd1a-85d7-401a-bb1b-8cdb4160da9a.png"
-    },
-    {
-      "channel_id": "TheMidWestPlainsman",
-      "title": "The Mid West Plainsman",
-      "description": "The Mid West Plainsman Is A Media Broadcast Content Creator In Waterloo, Iowa Covering Everything In The Cedar Valley Corridor and Central Iowa",
-      "start": "2026-12-20T04:50:00-06:00",
-      "end": "2026-12-20T05:50:00-06:00",
-      "icon": "https://mp3tourl.com/images/1790116455920-0030dd1a-85d7-401a-bb1b-8cdb4160da9a.png"
-    },
-    {
-      "channel_id": "TheMidWestPlainsman",
-      "title": "The Mid West Plainsman",
-      "description": "The Mid West Plainsman Is A Media Broadcast Content Creator In Waterloo, Iowa Covering Everything In The Cedar Valley Corridor and Central Iowa",
-      "start": "2026-12-20T05:50:00-06:00",
-      "end": "2026-12-20T06:50:00-06:00",
-      "icon": "https://mp3tourl.com/images/1790116455920-0030dd1a-85d7-401a-bb1b-8cdb4160da9a.png"
-    },
-    {
-      "channel_id": "TheMidWestPlainsman",
-      "title": "The Mid West Plainsman",
-      "description": "The Mid West Plainsman Is A Media Broadcast Content Creator In Waterloo, Iowa Covering Everything In The Cedar Valley Corridor and Central Iowa",
-      "start": "2026-12-20T06:50:00-06:00",
-      "end": "2026-12-20T07:50:00-06:00",
-      "icon": "https://mp3tourl.com/images/1790116455920-0030dd1a-85d7-401a-bb1b-8cdb4160da9a.png"
-    },
     {
       "channel_id": "TheMidWestPlainsman",
       "title": "The Mid West Plainsman",
@@ -1352,6 +1304,54 @@
       "description": "The Mid West Plainsman Is A Media Broadcast Content Creator In Waterloo, Iowa Covering Everything In The Cedar Valley Corridor and Central Iowa",
       "start": "2026-12-27T00:50:00-06:00",
       "end": "2026-12-27T01:50:00-06:00",
+      "icon": "https://mp3tourl.com/images/1790116455920-0030dd1a-85d7-401a-bb1b-8cdb4160da9a.png"
+    },
+    {
+      "channel_id": "TheMidWestPlainsman",
+      "title": "The Mid West Plainsman",
+      "description": "The Mid West Plainsman Is A Media Broadcast Content Creator In Waterloo, Iowa Covering Everything In The Cedar Valley Corridor and Central Iowa",
+      "start": "2026-12-27T01:50:00-06:00",
+      "end": "2026-12-27T02:50:00-06:00",
+      "icon": "https://mp3tourl.com/images/1790116455920-0030dd1a-85d7-401a-bb1b-8cdb4160da9a.png"
+    },
+    {
+      "channel_id": "TheMidWestPlainsman",
+      "title": "The Mid West Plainsman",
+      "description": "The Mid West Plainsman Is A Media Broadcast Content Creator In Waterloo, Iowa Covering Everything In The Cedar Valley Corridor and Central Iowa",
+      "start": "2026-12-27T02:50:00-06:00",
+      "end": "2026-12-27T03:50:00-06:00",
+      "icon": "https://mp3tourl.com/images/1790116455920-0030dd1a-85d7-401a-bb1b-8cdb4160da9a.png"
+    },
+    {
+      "channel_id": "TheMidWestPlainsman",
+      "title": "The Mid West Plainsman",
+      "description": "The Mid West Plainsman Is A Media Broadcast Content Creator In Waterloo, Iowa Covering Everything In The Cedar Valley Corridor and Central Iowa",
+      "start": "2026-12-27T03:50:00-06:00",
+      "end": "2026-12-27T04:50:00-06:00",
+      "icon": "https://mp3tourl.com/images/1790116455920-0030dd1a-85d7-401a-bb1b-8cdb4160da9a.png"
+    },
+    {
+      "channel_id": "TheMidWestPlainsman",
+      "title": "The Mid West Plainsman",
+      "description": "The Mid West Plainsman Is A Media Broadcast Content Creator In Waterloo, Iowa Covering Everything In The Cedar Valley Corridor and Central Iowa",
+      "start": "2026-12-27T04:50:00-06:00",
+      "end": "2026-12-27T05:50:00-06:00",
+      "icon": "https://mp3tourl.com/images/1790116455920-0030dd1a-85d7-401a-bb1b-8cdb4160da9a.png"
+    },
+    {
+      "channel_id": "TheMidWestPlainsman",
+      "title": "The Mid West Plainsman",
+      "description": "The Mid West Plainsman Is A Media Broadcast Content Creator In Waterloo, Iowa Covering Everything In The Cedar Valley Corridor and Central Iowa",
+      "start": "2026-12-27T05:50:00-06:00",
+      "end": "2026-12-27T06:50:00-06:00",
+      "icon": "https://mp3tourl.com/images/1790116455920-0030dd1a-85d7-401a-bb1b-8cdb4160da9a.png"
+    },
+    {
+      "channel_id": "TheMidWestPlainsman",
+      "title": "The Mid West Plainsman",
+      "description": "The Mid West Plainsman Is A Media Broadcast Content Creator In Waterloo, Iowa Covering Everything In The Cedar Valley Corridor and Central Iowa",
+      "start": "2026-12-27T06:50:00-06:00",
+      "end": "2026-12-27T07:50:00-06:00",
       "icon": "https://mp3tourl.com/images/1790116455920-0030dd1a-85d7-401a-bb1b-8cdb4160da9a.png"
     }
   ]
